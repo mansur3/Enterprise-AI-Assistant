@@ -1,0 +1,34 @@
+# Level 4 Enterprise AI Systems - Production Python Dependencies
+# Core Web & API Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+python-multipart>=0.0.12
+
+# Google Gemini Generative AI SDK
+google-genai>=1.15.0
+
+# Workflow Orchestration (LangChain / LangGraph)
+langgraph>=0.2.60
+langchain-core>=0.3.30
+
+# Hybrid Retrieval, Vector Indexing & Reranking
+rank-bm25>=0.2.2
+numpy>=1.26.4
+scikit-learn>=1.5.2
+qdrant-client>=1.12.0
+
+# Data Persistence & Audit Store
+sqlalchemy>=2.0.36
+psycopg[binary]>=3.2.3
+
+# Experiment Tracking, Evaluation & Observability
+mlflow>=2.18.0
+opentelemetry-api>=1.28.0
+opentelemetry-sdk>=1.28.0
+structlog>=24.4.0
+
+# Testing & Security Verification
+pytest>=8.3.3
+httpx>=0.27.2

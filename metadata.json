@@ -1,0 +1,6 @@
+{
+  "name": "Level 4 Enterprise AI Systems Workbench",
+  "description": "End-to-end Python & Gemini enterprise AI platform implementing ACL-enforced hybrid RAG knowledge operations, banking compliance intelligence with version diffing, omnichannel complaint resolution orchestration, and automated security evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
